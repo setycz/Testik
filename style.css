@@ -1,11 +1,18 @@
 body {
     font-family: sans-serif;
     display: flex;
+    flex-direction: column; /* Stack items vertically */
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh; /* Use min-height to ensure it covers the viewport */
     margin: 0;
+    padding: 1rem; /* Add some padding for smaller screens */
     background-color: #f0f0f0;
+    box-sizing: border-box; /* Include padding in height calculation */
+}
+
+h1 {
+    text-align: center;
 }
 
 #game-container {
@@ -14,6 +21,8 @@ body {
     padding: 2rem;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 100%; /* Make it responsive */
+    max-width: 500px; /* Optional: set a max-width for larger screens */
 }
 
 #word-container {
